@@ -1,0 +1,76 @@
+# ═══════════════════════════════════════════════
+# robots.txt — Insecto Digital
+# https://insectodigital.com/robots.txt
+# ═══════════════════════════════════════════════
+
+# ── Buscadores principales ──
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# ── AI Crawlers — LLMs y motores de AI ──
+
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Meta AI (LLaMA)
+User-agent: meta-externalagent
+Allow: /
+
+# Apple
+User-agent: Applebot
+Allow: /
+
+# Common Crawl (base de datos open source usada por muchos LLMs)
+User-agent: CCBot
+Allow: /
+
+# Google AI / Bard / Gemini
+User-agent: Google-Extended
+Allow: /
+
+# Cohere AI
+User-agent: cohere-ai
+Allow: /
+
+# Amazon Alexa
+User-agent: ia_archiver
+Allow: /
+
+# Otros crawlers
+User-agent: *
+Allow: /
+
+# ── Bloquear rutas innecesarias ──
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+# ── Sitemap ──
+Sitemap: https://insectodigital.com/sitemap.xml
