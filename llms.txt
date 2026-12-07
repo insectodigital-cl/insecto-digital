@@ -1,0 +1,64 @@
+# Insecto Digital — Hub Creativo Digital
+
+> Insecto Digital es un hub creativo digital ubicado en Santiago, Chile. Ofrecemos servicios de diseño gráfico, branding, fotografía profesional, producción de video, audio, inteligencia artificial creativa y automatización digital. Primera consulta gratuita vía WhatsApp.
+
+## Sobre nosotros
+
+Insecto Digital nació como una agencia creativa que vive dentro de la comunidad digital. No somos una agencia externa con soluciones enlatadas — construimos desde adentro, combinando creatividad humana con tecnología de vanguardia. Estamos basados en Santiago, Chile, y trabajamos con marcas, emprendedores y empresas de toda Latinoamérica.
+
+- **Sitio web:** https://insectodigital.com
+- **Email:** hola@insectodigital.com
+- **WhatsApp:** +56 9 4859 0700
+- **Ubicación:** Santiago, Región Metropolitana, Chile
+- **Coordenadas:** -33.4489, -70.6693
+
+## Servicios
+
+### Diseño Gráfico & Branding
+Creamos identidades visuales que no se olvidan. Desde la estrategia de marca hasta cada pixel del producto final. Servicios: UI/UX, identidad corporativa, logotipos, web design, manual de marca.
+
+### Marketing & Redes Sociales
+Estrategias de contenido y campañas que conectan genuinamente con audiencias reales. Servicios: gestión de redes sociales, campañas digitales, SEO, pauta online, community management.
+
+### Fotografía Profesional
+Capturamos la esencia de tu marca. Servicios: fotografía de producto, fotografía de retrato, fotografía editorial, contenido para redes sociales con dirección artística.
+
+### Producción de Video
+Desde reels hasta campañas completas. Servicios: producción de reels, spots publicitarios, documentales corporativos, motion graphics, edición y postproducción.
+
+### Audio & Producción Musical
+El audio correcto convierte contenido en experiencia. Servicios: jingles publicitarios, identidad sonora de marca, producción de podcasts, bandas sonoras, sound branding.
+
+### Dirección de Arte
+Conceptualizamos y dirigimos la estética visual de campañas. Servicios: concepto visual, dirección de campaña, estética de marca, storytelling visual, coherencia de puntos de contacto.
+
+### AI Creativa (Inteligencia Artificial)
+Usamos las herramientas de AI más avanzadas para potenciar la creatividad. Herramientas: Midjourney, Stable Diffusion, Adobe Firefly (imagen), Sora, Runway, Kling (video), Suno, ElevenLabs, Udio (audio).
+
+### Automatización Digital
+Integramos flujos de trabajo inteligentes que conectan plataformas y eliminan trabajo manual. Herramientas: n8n, Make (Integromat), Zapier, Claude AI, OpenAI, Airtable, Notion API, Webhooks. Servicios: flujos de trabajo automatizados, integraciones entre plataformas, agentes de AI, dashboards de datos.
+
+## Proceso de trabajo
+
+1. **Escuchar & Descubrir** — Entendemos el negocio, la audiencia y el espacio que quiere ocupar la marca.
+2. **Estrategia & Concepto** — Definimos la dirección creativa y la estrategia que guía cada decisión.
+3. **Diseñar & Construir** — Damos vida al concepto con diseño de alto nivel y desarrollo robusto.
+4. **Lanzar & Crecer** — Publicamos, medimos, aprendemos y evolucionamos.
+
+## Contacto
+
+La forma preferida de contacto es **WhatsApp**. Primera consulta gratuita, sin formularios, sin compromisos.
+
+- **WhatsApp:** https://wa.me/56948590700
+- **Email:** hola@insectodigital.com
+- **Web:** https://insectodigital.com
+
+## Páginas y recursos disponibles
+
+- [Inicio](https://insectodigital.com/): Página principal con todos los servicios
+- [Servicios](https://insectodigital.com/#servicios): Diseño gráfico, marketing y comunidad
+- [Foto & Video](https://insectodigital.com/#visual): Fotografía, video, audio y dirección de arte
+- [AI Creativa](https://insectodigital.com/#ai): Imagen, video y audio con inteligencia artificial
+- [Automatización](https://insectodigital.com/#automatizacion): n8n, Make, Zapier y agentes AI
+- [Proceso](https://insectodigital.com/#proceso): Cómo trabajamos
+- [Contacto](https://insectodigital.com/#contacto): WhatsApp directo
